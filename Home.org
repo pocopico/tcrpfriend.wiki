@@ -51,15 +51,15 @@ Required Files :
 In general the keys should not be manually edited but there are some keys that instruct TCRP Friend to act
 in a certain way. These are :
 
- | "friendautoupd": "true" | |
-    | "hidesensitive": "true" | |
-    | "ipsettings": {  |        |
-    |   "ipset": "",   |        |
-    |   "ipaddr": "",  |        |
-    |   "ipgw": "",    |        |
-    |   "ipdns": "",   |        |
-    |   "ipproxy": ""  |        |
-    |   },             |        |
+    | "friendautoupd": "true" | If set to true (default) TCRP Friend will seek for TCRP Friend updates and update automatically       |
+    | "hidesensitive": "true" |  If set to true (default) TCRP Friend will hide sensitive info from screen after going for boot       |
+    | "ipsettings": {         | In no DHCP environments this is where you set your TCRP Friend manual IP settings |
+    |   "ipset": "",          | static or dhcp |
+    |   "ipaddr": "",         | IP Address e.g. 192.168.1.98/24       |
+    |   "ipgw": "",           | Gateway       |
+    |   "ipdns": "",          | DNS       |
+    |   "ipproxy": ""         | PROXY:PORT       |
+    |   },                    |        |
 
 
 
