@@ -1,17 +1,16 @@
 Welcome to the tcrpfriend wiki!
 
  |Filename         |Description |
- |vmlinuz64        |            |
- |cde              |            |
- |corepure64.gz    |            |
- |lastsession      |            |
- |fatresize        |            |
- |backup           |            |
- |mydata.tgz       |            |
- |auxfiles         |            |
- |zImage-dsm       |            |
- |initrd-dsm       |            |
- |friendlog.log    |            |
- |initrd-friend    |            |
- |bzImage-friend   |            |
- |user_config.json |            |
+ |vmlinuz64        |Tinycore Linux kernel            |
+ |cde              |Tinycore Linux Packages|
+ |corepure64.gz    |Tinycore Linux Ramdisk |
+ |lastsession      |TCRP Last session files |
+ |backup           |backup files created with ./rploader.sh backuploader|
+ |mydata.tgz       |Tinycore Linux user files|
+ |auxfiles         |TCRP auxfiles, cache pat files etc|
+ |zImage-dsm       |Patched DSM kernel|
+ |initrd-dsm       |Patched DSM ramdisk|
+ |friendlog.log    |TCRP Friend log|
+ |initrd-friend    |TCRP Friend ramdisk|
+ |bzImage-friend   |TCRP Friend kernel            |
+ |user_config.json |TCRP Friend and TCRP user_config.json, contains user configuration keys |
