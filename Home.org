@@ -1,4 +1,4 @@
-* Welcome to the tcrpfriend, some generic instruction for TCRP Friend.
+* Welcome to the tcrpfriend, some generic instructions for TCRP Friend.
 
 TCRP Friend boots automatically after including it with your build or bringfriend command.
 
