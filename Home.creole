@@ -1,7 +1,6 @@
 Welcome to the tcrpfriend wiki!
 
  |Filename         |Description |
- --------------------------------
  |vmlinuz64        |            |
  |cde              |            |
  |corepure64.gz    |            |
