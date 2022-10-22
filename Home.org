@@ -10,8 +10,15 @@ Description: Patches the kernel
 Command: ./boot.sh patchramdisk
 Description: Patches the ramdisk
 
+Command: ./boot.sh extractramdisk
+Description: extracts ramdisk for troubleshooting
+
+Command: ./boot.sh forcejunior
+Description: Boots the system and forces re-install
+
 Command: ./boot.sh
 Description: Boots the system
+
 
 
 Required Files : 
