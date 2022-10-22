@@ -46,3 +46,9 @@ Required Files :
  |user_config.json |TCRP Friend and TCRP user_config.json, contains user configuration keys |
 
 
+* TCRP Friend specific configuration keys
+
+
+
+
+
