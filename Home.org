@@ -16,9 +16,9 @@ Description: Boots the system
 
 Required Files : 
 
-File/Location: /mnt/tcrp
-Description: Its the third partition of the loader that holds a number of files required for loader operation. Do not remove files from the loader disk unless you are certain that can be removed.
-Files and description : 
+* File/Location: /mnt/tcrp
+* Description: Its the third partition of the loader that holds a number of files required for loader operation. Do not remove files from the loader disk unless you are certain that can be removed.
+* Files and description : 
 
 
 
