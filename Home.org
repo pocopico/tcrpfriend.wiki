@@ -46,7 +46,21 @@ Required Files :
  |user_config.json |TCRP Friend and TCRP user_config.json, contains user configuration keys |
 
 
-* TCRP Friend specific configuration keys
+* TCRP Friend specific user_config.json configuration keys that enable disable functions
+
+In general the keys should not be manually edited but there are some keys that instruct TCRP Friend to act
+in a certain way. These are :
+
+ | "friendautoupd": "true" | |
+    | "hidesensitive": "true" | |
+    | "ipsettings": {  |        |
+    |   "ipset": "",   |        |
+    |   "ipaddr": "",  |        |
+    |   "ipgw": "",    |        |
+    |   "ipdns": "",   |        |
+    |   "ipproxy": ""  |        |
+    |   },             |        |
+
 
 
 
