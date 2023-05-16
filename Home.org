@@ -4,20 +4,13 @@ TCRP Friend boots automatically after including it with your build or bringfrien
 
 On the booting countdown you can stop and perform manually a series of actions 
 
-Command: ./boot.sh patchkernel
-Description: Patches the kernel
-
-Command: ./boot.sh patchramdisk
-Description: Patches the ramdisk
-
-Command: ./boot.sh extractramdisk
-Description: extracts ramdisk for troubleshooting
-
-Command: ./boot.sh forcejunior
-Description: Boots the system and forces re-install
-
-Command: ./boot.sh
-Description: Boots the system
+ |Command |Description |
+ |./boot.sh patchkernel       |Patches the kernel            |
+ |./boot.sh patchramdisk |Patches the ramdisk            |
+ |./boot.sh extractramdisk |extracts ramdisk for troubleshooting    |
+ |./boot.sh forcejunior |Boots the system and forces re-install            |
+ |./boot.sh patchkernel       |Patches the kernel            |
+ |./boot.sh |Boots the system            |
 
 
 
