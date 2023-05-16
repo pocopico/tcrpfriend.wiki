@@ -53,6 +53,7 @@ in a certain way. These are :
 
     | "friendautoupd": "true" | If set to true (default) TCRP Friend will seek for TCRP Friend updates and update automatically       |
     | "hidesensitive": "true" |  If set to true (default) TCRP Friend will hide sensitive info from screen after going for boot       |
+    | "staticboot": "false"   |  If set to true TCRP Friend will exit after update checks/patches and will boot from your static grub entry      |
     | "ipsettings": {         | In no DHCP environments this is where you set your TCRP Friend manual IP settings |
     |   "ipset": "",          | static or dhcp |
     |   "ipaddr": "",         | IP Address e.g. 192.168.1.98/24       |
